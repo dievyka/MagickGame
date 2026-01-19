@@ -1,0 +1,62 @@
+# ========== Unity игнорируемые папки ==========
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emory[Cc]aptures/
+[Pp]ackages/
+!Packages/manifest.json
+
+# ========== Автогенерируемые файлы Unity ==========
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# ========== Системные файлы Windows ==========
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+*~
+~*
+ehthumbs.db
+[Dd]esktop.ini
+
+# ========== Visual Studio ==========
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.opendb
+
+# ========== Rider ==========
+.idea/
+*.sln.iml
+
+# ========== Кэш и временные файлы ==========
+*.log
+*.pid
+sysinfo.txt
+[Ll]ocal[Cc]ache/
+
+# ========== Unity пакеты ==========
+**/PackageCache/
+
+# ========== Другие проекты ==========
+# Если есть GameTest3
+GameTest3/[Ll]ibrary/
+GameTest3/[Tt]emp/
+GameTest3/[Oo]bj/
+GameTest3/[Bb]uild/
